@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+venv/
+.env
+.env.*
+.venv/
+.venv/*
+
+# Chroma stores
+chroma_long_term/
+chroma_short_term/
+
+# Streamlit and other
+.streamlit/
+*.log
+.DS_Store
+
+# Model caches
+whisper/
+*.onnx
+*.pth
+
+# OS
+Thumbs.db
+
+# Data and artifacts (ignore large assets - adjust if you actually want to track them)
+*.wav
+*.png
+image.png
+harvard.wav
